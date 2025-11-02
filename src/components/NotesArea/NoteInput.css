@@ -1,0 +1,74 @@
+/* NoteInput component styles */
+.note-input-container {
+  padding: 10px;
+  border: 10px solid #001f8b;
+}
+.note-area {
+  background: #fff;
+  align-items: end;
+  flex-direction: row;
+}
+.note-input-wrapper {
+  background: white;
+  border-radius: 8px;
+  display: flex;
+  align-items: end;
+}
+
+.note-textarea {
+  flex: 1;
+  padding: 8px;
+  outline: none;
+  border-bottom: none;
+  border-left: none;
+  border-right: none;
+  resize: none;
+  margin: 0;
+  /* border-radius: 8px; */
+  min-height: 100px;
+  max-height: 128px;
+  font-size: 16px;
+  line-height: 1.4;
+  font-family: inherit;
+  width: 70vw;
+}
+
+.note-textarea::placeholder {
+  color: #9ca3af;
+}
+
+.send-button {
+  padding: 12px;
+  margin: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-left: 90%;
+}
+
+.send-button:not(.active) {
+  cursor: not-allowed;
+}
+
+.send-button.active:hover {
+  color: white;
+  transform: scale(1.05);
+}
+
+.arrow-icon.active {
+  color: white;
+  padding: 12px;
+  margin: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 90%;
+}

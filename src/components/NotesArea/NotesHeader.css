@@ -1,0 +1,28 @@
+.notes-header {
+  background-color: #001f8b;
+  color: white;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: white;
+  padding: 4px;
+  margin-right: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.back-button:hover {
+  background-color: rgba(59, 130, 246, 0.8);
+}
+
+.header-title {
+  font-size: 18px;
+  font-weight: 500;
+  margin-left: 12px;
+}

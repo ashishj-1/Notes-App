@@ -1,0 +1,126 @@
+/* EmptyState component styles */
+.empty-state {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 100%);
+  text-align: center;
+  padding: 32px;
+  height: 100vh;
+}
+
+.illustration-container {
+  margin-bottom: 32px;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.illustration-image {
+  max-width: 400px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Floating animation for illustration */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.empty-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 16px 0;
+  animation: fadeIn 0.6s ease-out 0.2s backwards;
+}
+
+.empty-description {
+  color: #6b7280;
+  max-width: 500px;
+  line-height: 1.6;
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  animation: fadeIn 0.6s ease-out 0.4s backwards;
+}
+
+.encryption-info {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #6b7280;
+  gap: 8px;
+  animation: fadeIn 0.6s ease-out 0.6s backwards;
+}
+
+.lock-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .empty-state {
+    padding: 24px 16px;
+  }
+
+  .illustration-image {
+    max-width: 280px;
+  }
+
+  .empty-title {
+    font-size: 28px;
+  }
+
+  .empty-description {
+    font-size: 15px;
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .illustration-image {
+    max-width: 240px;
+  }
+
+  .empty-title {
+    font-size: 24px;
+  }
+
+  .empty-description {
+    font-size: 14px;
+  }
+
+  .encryption-info {
+    font-size: 13px;
+  }
+}
+
+/* Animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Print styles */
+@media print {
+  .empty-state {
+    display: none !important;
+  }
+}
